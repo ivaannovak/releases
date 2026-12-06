@@ -1,0 +1,8 @@
+# Blokić: popis podržavatelja
+# Jedan redak = jedna uplata:  broj_vozača   iznos_u_EUR   datum_uplate
+# Razmaci ili točka-zarez između polja. Sve iza znaka # aplikacija ignorira.
+# Isti vozač može imati više redaka; vrijedi zadnja uplata po datumu.
+# Datum: GGGG-MM-DD (npr. 2026-12-05) ili GGGG-MM.
+
+poruka: Hvala svima koji podržavaju razvoj Blokića!
+41791   2.50   2026-12-06   # Revolut

@@ -1,0 +1,25 @@
+{
+  "327": {
+    "r": {
+      "6": [
+        "Črnomerec",
+        "Trg bana J. Jelačića",
+        "Trg žrt. fašizma",
+        "Branimir centar",
+        "Držićeva",
+        "Sopot"
+      ],
+      "13": [
+        "Kvaternikov trg",
+        "Šubićeva",
+        "Trg žrt. fašizma",
+        "Glavni kolodvor",
+        "Vodnikova",
+        "Lisinski"
+      ]
+    },
+    "avoid": [
+      "Zrinjevac"
+    ]
+  }
+}

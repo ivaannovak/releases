@@ -5,4 +5,5 @@
 # Datum: GGGG-MM-DD (npr. 2026-12-05) ili GGGG-MM.
 
 poruka: Hvala svima koji podržavaju razvoj Blokića!
-41791   2.50   2026-12-06   # Revolut
+41791   SPE   2026-12-06   # Revolut
+21145   SPE   2026-12-06   # Revolut
